@@ -24,8 +24,7 @@ never redistributed; each user works with their own CZDS account.
 ## Use of generative AI
 
 The research code this project builds on was written with substantial help from AI coding assistants (Anthropic
-Claude, OpenAI Codex). This README and the project description were drafted with help from Claude. Any future
-contribution policy on generative AI will be published in this repository.
+Claude, OpenAI Codex). Any future contribution policy on generative AI will be published in this repository.
 
 ## Licence
 
